@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+pillow
+numpy
+streamlit-webrtc
+av
